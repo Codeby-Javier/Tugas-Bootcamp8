@@ -1,0 +1,19 @@
+/* Styling kustom untuk Tugas_8 */
+
+body {
+    background-color: #e9ecef; /* Warna latar belakang abu-abu muda */
+}
+
+.container {
+    max-width: 800px;
+}
+
+.card-header {
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
+}
+
+.card {
+    border-radius: 8px;
+    border: none;
+}
